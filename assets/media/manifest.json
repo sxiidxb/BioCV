@@ -1,0 +1,145 @@
+{
+  "matches": [],
+  "clips": [
+    {
+      "category": "shot",
+      "categoryLabel": "Shot Stopping",
+      "match": "VS AL FATH",
+      "clips": [
+        {
+          "file": "Sai Match Highlights/Shot Stopping/VS AL FATH/VID_20261015_075409_301.mp4",
+          "poster": "assets/media/vid-20261015-075409-301.jpg",
+          "duration": 4.1,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 4844082,
+          "posterBytes": 25248
+        },
+        {
+          "file": "Sai Match Highlights/Shot Stopping/VS AL FATH/VID_20261015_075422_001.mp4",
+          "poster": "assets/media/vid-20261015-075422-001.jpg",
+          "duration": 5.3,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 6370181,
+          "posterBytes": 26052
+        },
+        {
+          "file": "Sai Match Highlights/Shot Stopping/VS AL FATH/VID_20261015_075448_466.mp4",
+          "poster": "assets/media/vid-20261015-075448-466.jpg",
+          "duration": 1.7,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 2341845,
+          "posterBytes": 23970
+        },
+        {
+          "file": "Sai Match Highlights/Shot Stopping/VS AL FATH/VID_20261015_075453_415.mp4",
+          "poster": "assets/media/vid-20261015-075453-415.jpg",
+          "duration": 4.8,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 5708624,
+          "posterBytes": 21592
+        },
+        {
+          "file": "Sai Match Highlights/Shot Stopping/VS AL FATH/VID_20261015_075500_292.mp4",
+          "poster": "assets/media/vid-20261015-075500-292.jpg",
+          "duration": 3.5,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 4278372,
+          "posterBytes": 23433
+        },
+        {
+          "file": "Sai Match Highlights/Shot Stopping/VS AL FATH/VID_20261015_075517_768.mp4",
+          "poster": "assets/media/vid-20261015-075517-768.jpg",
+          "duration": 8.4,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 9842338,
+          "posterBytes": 22075
+        },
+        {
+          "file": "Sai Match Highlights/Shot Stopping/VS AL FATH/VID_20261015_075525_750.mp4",
+          "poster": "assets/media/vid-20261015-075525-750.jpg",
+          "duration": 2.7,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 3393802,
+          "posterBytes": 29774
+        },
+        {
+          "file": "Sai Match Highlights/Shot Stopping/VS AL FATH/VID_20261015_075531_633.mp4",
+          "poster": "assets/media/vid-20261015-075531-633.jpg",
+          "duration": 2.4,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 3014666,
+          "posterBytes": 22158
+        }
+      ]
+    },
+    {
+      "category": "distribution",
+      "categoryLabel": "Distribution",
+      "match": "VS AL FATH",
+      "clips": [
+        {
+          "file": "Sai Match Highlights/Distribution/VS AL FATH/VID_20261015_075415_689.mp4",
+          "poster": "assets/media/vid-20261015-075415-689.jpg",
+          "duration": 5.2,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 6213703,
+          "posterBytes": 22360
+        },
+        {
+          "file": "Sai Match Highlights/Distribution/VS AL FATH/VID_20261015_075429_088.mp4",
+          "poster": "assets/media/vid-20261015-075429-088.jpg",
+          "duration": 5.1,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 6099496,
+          "posterBytes": 29305
+        },
+        {
+          "file": "Sai Match Highlights/Distribution/VS AL FATH/VID_20261015_075435_544.mp4",
+          "poster": "assets/media/vid-20261015-075435-544.jpg",
+          "duration": 4.8,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 5782719,
+          "posterBytes": 17165
+        },
+        {
+          "file": "Sai Match Highlights/Distribution/VS AL FATH/VID_20261015_075442_038.mp4",
+          "poster": "assets/media/vid-20261015-075442-038.jpg",
+          "duration": 4.1,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 4878913,
+          "posterBytes": 27061
+        },
+        {
+          "file": "Sai Match Highlights/Distribution/VS AL FATH/VID_20261015_075505_782.mp4",
+          "poster": "assets/media/vid-20261015-075505-782.jpg",
+          "duration": 4.6,
+          "width": 1080,
+          "height": 1080,
+          "bytes": 5606883,
+          "posterBytes": 22219
+        }
+      ]
+    }
+  ],
+  "full": {
+    "file": "Sai Match Highlights/Full Video.mp4",
+    "poster": "assets/media/full-match.jpg",
+    "duration": 56.4,
+    "width": 1080,
+    "height": 1080,
+    "bytes": 91876992
+  },
+  "audio": "Sai Match Highlights/Music for highlights/al fath/My Video.mp3"
+}

@@ -1,0 +1,59 @@
+{
+  "tracks": [
+    {
+      "id": "original",
+      "title": "Match Theme (Original Cut)",
+      "tag": "Player's own cut",
+      "file": "assets/audio/original-theme.mp3",
+      "style": "Original",
+      "duration": 654.5,
+      "bytes": 10447545,
+      "rms": 0.1784,
+      "peak": 0.8383
+    },
+    {
+      "id": "surge",
+      "title": "Stadium Surge",
+      "tag": "128 BPM anthem",
+      "file": "assets/audio/stadium-surge.mp3",
+      "style": "Generated remix",
+      "duration": 90.0,
+      "bytes": 2270507,
+      "rms": 0.169,
+      "peak": 0.9011
+    },
+    {
+      "id": "night",
+      "title": "Night Match",
+      "tag": "100 BPM half-time",
+      "file": "assets/audio/night-match.mp3",
+      "style": "Generated remix",
+      "duration": 92.0,
+      "bytes": 2250682,
+      "rms": 0.2173,
+      "peak": 0.8967
+    },
+    {
+      "id": "goal",
+      "title": "Goal Moment",
+      "tag": "Climax + impacts",
+      "file": "assets/audio/goal-moment.mp3",
+      "style": "Generated remix",
+      "duration": 40.0,
+      "bytes": 1021272,
+      "rms": 0.1794,
+      "peak": 0.8969
+    },
+    {
+      "id": "break",
+      "title": "Fast Break",
+      "tag": "170 BPM drum & bass",
+      "file": "assets/audio/fast-break.mp3",
+      "style": "Generated remix",
+      "duration": 86.0,
+      "bytes": 2365043,
+      "rms": 0.158,
+      "peak": 0.8948
+    }
+  ]
+}
