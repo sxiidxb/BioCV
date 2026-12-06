@@ -14,11 +14,7 @@
      cut; the other four are high-energy sports beds built from it with the
      tools/build_playlist.py pipeline. */
   var PLAYLIST = [
-    { id: 'cold', title: 'Cold — Twofaced (Slowed)', tag: 'Slowed + looped cut', src: 'assets/audio/cold-theme.mp3', length: '10:34' },
-    { id: 'night', title: 'Cold — Night Match', tag: '100 BPM dark sub', src: 'assets/audio/night-match.mp3', length: '1:32' },
-    { id: 'goal', title: 'Cold — Goal Moment', tag: 'Climax + impacts', src: 'assets/audio/goal-moment.mp3', length: '0:40' },
-    { id: 'surge', title: 'Cold — Stadium Surge', tag: '128 BPM anthem', src: 'assets/audio/stadium-surge.mp3', length: '1:30' },
-    { id: 'break', title: 'Cold — Fast Break', tag: '170 BPM drum & bass', src: 'assets/audio/fast-break.mp3', length: '1:26' }
+    { id: 'cold', title: 'Cold — Twofaced (Slowed)', tag: 'Slowed + looped cut', src: 'assets/audio/cold-theme.mp3', length: '11:52' }
   ];
 
   function $(selector, scope) { return (scope || document).querySelector(selector); }
